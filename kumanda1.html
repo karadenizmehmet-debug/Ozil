@@ -168,7 +168,7 @@
 <script>try{if(localStorage.getItem("kumanda-tema")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 </head>
 <body>
-<div id="surumEtiket" style="text-align:center;font-size:13px;font-weight:700;color:#2f3542;padding:6px 0 2px">oZil Kumanda <span style="font-weight:600;color:#888">v1.3</span><button type="button" id="paylasDugme" class="paylasBtn"></button><button type="button" id="temaDugme" aria-label="Koyu moda geç"></button></div>
+<div id="surumEtiket" style="text-align:center;font-size:13px;font-weight:700;color:#2f3542;padding:6px 0 2px">oZil Kumanda <span style="font-weight:600;color:#888">v1.3.1</span><button type="button" id="paylasDugme" class="paylasBtn"></button><button type="button" id="temaDugme" aria-label="Koyu moda geç"></button></div>
 <div id="ekran_giris">
   <h2 style="line-height:1.4">
     Nimetullah Nahçivani<br>
@@ -405,7 +405,6 @@ const DB_YOLU = {
   durum: "kumanda/durum",
   sistem_durum: "kumanda/sistem_durum",
   genel_ayar: "kumanda/genel_ayar",
-  sifre: "kumanda/sifre",
   ayarlar: "kumanda/ayarlar",
   hava: "kumanda/hava",
   mikrofon_url: "kumanda/mikrofon_url",
@@ -458,7 +457,7 @@ auth.onAuthStateChanged(async (user) => {
 
 function toast(mesaj) {
   const el = document.getElementById("toast");
-  el.innerHTML = mesaj; el.className = "show"; setTimeout(() => el.className = "", 3000);
+  el.textContent = mesaj; el.className = "show"; setTimeout(() => el.className = "", 3000);
 }
 
 function ekranGoster(ekran) {
