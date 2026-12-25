@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>📱 oZil Kumanda</title>
+<title>oZil Kumanda</title>
 <style>
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   body{font-family:'Segoe UI',sans-serif;background-color:#f1f2f6;text-align:center;padding:10px;margin:0}
@@ -108,11 +108,67 @@
   #temaDugme,#paylasDugme{position:absolute;right:2px;top:0;width:30px;height:30px;padding:0;border:1px solid #ced6e0;background:#fff;color:#57606f;border-radius:8px;display:flex;align-items:center;justify-content:center;cursor:pointer}
   #paylasDugme{right:40px}
   #temaDugme svg,#paylasDugme svg{width:18px;height:18px;display:block}
+/* ===== iPhone tarzı görünüm: denetim merkezi · Mehmet Karadeniz, 2026-2027 =====
+   Yalnız görünüm katmanı; yukarıdaki kuralları ezer, işlevlere dokunmaz. */
+:root{--cam:rgba(255,255,255,.62);--cam2:rgba(255,255,255,.55);--yz:#120f24;--yz2:#4d4866;--cz:rgba(30,20,70,.13)}
+  html[data-theme="dark"]{--cam:rgba(28,24,48,.62);--cam2:rgba(255,255,255,.13);--yz:#fff;--yz2:#c5c0dc;--cz:rgba(255,255,255,.14);filter:none;background:#0c0918;color-scheme:dark}
+  html[data-theme="dark"] img,html[data-theme="dark"] canvas,html[data-theme="dark"] video,html[data-theme="dark"] .btn,html[data-theme="dark"] #toast{filter:none}
+  /* İmza: denetim merkezi. Renkli duvar kâğıdı üstünde buzlu cam karolar ve yuvarlak zil düğmeleri */
+  html{min-height:100%;background:#cbb8f0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,Roboto,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:var(--yz);background:none;padding:12px 16px 40px;font-size:16px}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(90% 60% at 100% 0,#ffb38a 0,transparent 70%),radial-gradient(90% 60% at 0 25%,#8fb6ff 0,transparent 70%),radial-gradient(110% 60% at 70% 100%,#e58ad0 0,transparent 70%),#bda6ee}
+  html[data-theme="dark"] body::before{background:radial-gradient(90% 60% at 100% 0,#8a3a1e 0,transparent 70%),radial-gradient(90% 60% at 0 25%,#1e3d94 0,transparent 70%),radial-gradient(110% 60% at 70% 100%,#7a2468 0,transparent 70%),#1c1238}
+  #surumEtiket{color:var(--yz)!important;font-size:17px!important;text-align:left!important;padding:calc(8px + env(safe-area-inset-top)) 4px 14px!important;max-width:500px;margin:0 auto;font-weight:700!important}
+  #surumEtiket span{color:var(--yz2)!important;font-size:13px;font-weight:500!important}
+  #temaDugme,#paylasDugme{top:calc(2px + env(safe-area-inset-top));right:0;width:38px;height:38px;border:0;border-radius:50%;background:var(--cam);color:var(--yz)}#paylasDugme{right:46px}
+  h2,h2 span{color:var(--yz)!important}h2{font-size:28px;letter-spacing:-.8px;font-weight:800}
+  .info,.slider-cont,#vol_val,small,.cihaz-durum,.cihaz-adi,.sarki-name,.kullanici-email,.fb-gun-adi,.fb-gun-tarih{color:var(--yz2)!important}.cihaz-adi,.sarki-name,.kullanici-email,.fb-gun-adi,#vol_val,#hava_bilgi{color:var(--yz)!important}
+  .card,.ders-bar,.user-bar,.cihaz-kart,[style*="position:sticky"]{background:var(--cam)!important;-webkit-backdrop-filter:blur(28px) saturate(1.7);backdrop-filter:blur(28px) saturate(1.7);border:0;border-radius:28px;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.4)!important;padding:18px;margin-bottom:14px;color:var(--yz)}
+  html[data-theme="dark"] .card,html[data-theme="dark"] .ders-bar,html[data-theme="dark"] .user-bar,html[data-theme="dark"] .cihaz-kart,html[data-theme="dark"] [style*="position:sticky"]{box-shadow:inset 0 0 0 .5px rgba(255,255,255,.16)!important}
+  .card{text-align:left}.card strong{font-size:18px;letter-spacing:-.3px}
+  #cihaz_listesi_container{background:none!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0!important}
+  .user-bar{padding:12px 14px}.user-avatar-placeholder{background:var(--cam2)}.user-name{font-size:17px}.user-email{font-size:13px;opacity:1;color:var(--yz2)}
+  #durum_bar{background:var(--cam2)!important;color:var(--yz)!important;font-size:13px!important}
+  .ders-bar{border-left:0;padding:20px}.ders-durum-metin{font-size:22px;font-weight:750;letter-spacing:-.5px;color:var(--yz);text-align:left}.ders-durum-alt{font-size:15px;color:var(--yz2);text-align:left}.ders-badge{font-size:14px;padding:7px 14px}
+  .badge-ders{background:#1659d6}.badge-teneffus{background:#15803d}.badge-bekle{background:#a85b00}.badge-bitti{background:#5b6472}
+  input[type=text],input[type=email],input[type=password],input[type=number],select,#ekran_yonetim input,#ekran_yonetim select{border:0!important;border-radius:16px!important;background:var(--cam2)!important;color:var(--yz)!important;font-size:16px!important;padding:13px!important}
+  select option{color:#111;background:#fff}
+  input::placeholder{color:var(--yz2)}
+  input[type=range]{-webkit-appearance:none;appearance:none;height:46px;border-radius:18px;background:var(--cam2);overflow:hidden}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:46px;border-radius:8px;background:#fff;box-shadow:-500px 0 0 493px rgba(255,255,255,.92)}
+  html[data-theme="dark"] input[type=range]::-webkit-slider-thumb{box-shadow:-500px 0 0 493px rgba(255,255,255,.75)}
+  input[type=range]::-moz-range-progress{height:46px;background:#fff}
+  .slider-cont{padding:6px 0 4px}#vol_val{font-size:15px;font-weight:600}
+  .grid{gap:12px;margin-bottom:14px}
+  .btn,.btn:active{border-radius:26px;box-shadow:none!important;font-size:16px;font-weight:600;transition:transform .12s}.btn:active{transform:scale(.96)}
+  .grid .btn:not(#btn_sistem){background:var(--cam)!important;color:var(--yz);-webkit-backdrop-filter:blur(28px) saturate(1.7);backdrop-filter:blur(28px) saturate(1.7);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.35)!important;align-items:flex-start;gap:14px;padding:14px;text-align:left}
+  .grid .btn .icon{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:23px;margin:0;background:var(--r,#1659d6)}
+  .grid .dark{--r:#2b2744}.grid .blue{--r:#1659d6}.grid .green{--r:#15803d}.grid .orange{--r:#b85f00}.grid .red{--r:#cf2b2b}.grid .purple{--r:#7a35c9}.grid .gray{--r:#4a5162}
+  .grid .full:not(#btn_sistem){flex-direction:row;align-items:center;justify-content:flex-start;padding:12px 14px}
+  .blue{background:#1659d6}.green{background:#15803d}.orange{background:#b85f00}.red{background:#cf2b2b}.purple{background:#7a35c9}.gray{background:#4a5162}.dark{background:#2b2744}
+  #btn_sistem{padding:18px;font-size:18px;color:#fff}
+  .btn[style*="padding"]{border-radius:18px}
+  #btn_mik{border-radius:20px;flex-direction:row;gap:10px}
+  .footer{background:var(--cam);-webkit-backdrop-filter:blur(28px) saturate(1.7);backdrop-filter:blur(28px) saturate(1.7);border-radius:26px;padding:6px;margin-top:6px;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.35);flex-wrap:wrap}
+  .footer a{color:var(--yz);font-size:14px;font-weight:600;padding:12px 6px}
+  .sarki-item{background:none;border-color:var(--cz);padding:16px}.sarki-item:active{background:var(--cam2)}.play-btn{color:var(--yz)}.card[style*="padding:0"]{padding:0!important;overflow:hidden}
+  #zil_secili_tip,.cihaz-id{color:var(--yz)!important}
+  input[type=checkbox]{width:24px;height:24px;accent-color:#15803d}
+  .kullanici-item{border-color:var(--cz);padding:12px 4px}.onayla-btn,.sil-btn,.pasif-btn,.cihaz-erisim-btn,.cihaz-program-btn{border-radius:999px;padding:9px 15px;font-size:14px}
+  #ekran_yonetim button{border-radius:18px}
+  .fb-gun-kart{border:0;background:var(--cam2);border-radius:20px;padding:14px 10px}.fb-gun-kart.bugun{box-shadow:0 0 0 2px #1659d6;background:var(--cam2)}.fb-gun-kart.kapali{background:rgba(207,43,43,.2)}.fb-gun-toggle{border-radius:999px;padding:9px}.fb-gun-toggle.otomatik{background:#15803d}.fb-gun-toggle.kapali{background:#cf2b2b}
+  #toast{border-radius:999px;padding:14px 22px;background:#120f24;bottom:calc(26px + env(safe-area-inset-bottom))}html[data-theme="dark"] #toast{background:#fff;color:#111}
+  #qr_modal>div{border-radius:34px!important}
+  /* Giriş */
+  #ekran_giris{margin:16vh auto 0}#ekran_giris::before{content:"";display:block;width:104px;height:104px;margin:0 auto 26px;border-radius:26px;background:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M6 9a6 6 0 1 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9%22/%3E%3Cpath d=%22M10 20a2.2 2.2 0 0 0 4 0%22/%3E%3C/svg%3E') center/56px no-repeat,linear-gradient(160deg,#fff,#ffe1cf);box-shadow:0 22px 44px -18px rgba(70,30,130,.65)}
+  #ekran_giris h2 span{letter-spacing:-.2px}#ekran_giris h2 span+br+span{color:var(--yz2)!important;font-weight:500}#ekran_giris button{border-radius:999px;background:#120f24;box-shadow:none;padding:16px;font-size:17px;border:0}html[data-theme="dark"] #ekran_giris button{background:#fff;color:#111}
+  #ekran_giris>div[style]{color:var(--yz2)!important}.hata{color:#a31515}html[data-theme="dark"] .hata{color:#ff9d95}
+  button{font-family:inherit}
 </style>
 <script>try{if(localStorage.getItem("kumanda-tema")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 </head>
 <body>
-<div id="surumEtiket" style="text-align:center;font-size:13px;font-weight:700;color:#2f3542;padding:6px 0 2px">📱 oZil Kumanda <span style="font-weight:600;color:#888">v1.2</span><button type="button" id="paylasDugme" class="paylasBtn"></button><button type="button" id="temaDugme" aria-label="Koyu moda geç"></button></div>
+<div id="surumEtiket" style="text-align:center;font-size:13px;font-weight:700;color:#2f3542;padding:6px 0 2px">oZil Kumanda <span style="font-weight:600;color:#888">v1.3</span><button type="button" id="paylasDugme" class="paylasBtn"></button><button type="button" id="temaDugme" aria-label="Koyu moda geç"></button></div>
 <div id="ekran_giris">
   <h2 style="line-height:1.4">
     Nimetullah Nahçivani<br>
