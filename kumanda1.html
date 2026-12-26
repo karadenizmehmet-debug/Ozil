@@ -163,12 +163,38 @@
   #ekran_giris{margin:16vh auto 0}#ekran_giris::before{content:"";display:block;width:104px;height:104px;margin:0 auto 26px;border-radius:26px;background:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22black%22 stroke-width=%221.9%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M6 9a6 6 0 1 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9%22/%3E%3Cpath d=%22M10 20a2.2 2.2 0 0 0 4 0%22/%3E%3C/svg%3E') center/56px no-repeat,linear-gradient(160deg,#fff,#ffe1cf);box-shadow:0 22px 44px -18px rgba(70,30,130,.65)}
   #ekran_giris h2 span{letter-spacing:-.2px}#ekran_giris h2 span+br+span{color:var(--yz2)!important;font-weight:500}#ekran_giris button{border-radius:999px;background:#120f24;box-shadow:none;padding:16px;font-size:17px;border:0}html[data-theme="dark"] #ekran_giris button{background:#fff;color:#111}
   #ekran_giris>div[style]{color:var(--yz2)!important}.hata{color:#a31515}html[data-theme="dark"] .hata{color:#ff9d95}
+  /* ===== Zil önde: ortada çalan zil, altında ziller; seyrek ve riskli işler ayrı bölümde · Mehmet Karadeniz, 2026-2027 ===== */
+  #ekran_kumanda{padding-bottom:110px}
+  .user-bar{background:none!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0 2px;margin-bottom:4px}.user-email{display:none}.user-avatar-placeholder{background:var(--cam)}#durum_bar{background:var(--cam)!important;margin:0;max-width:62%}
+  .ders-bar{position:relative;background:none!important;box-shadow:none!important;-webkit-backdrop-filter:none;backdrop-filter:none;display:grid;place-items:center;justify-content:center;border:0!important;height:300px;padding:0;margin:0 0 6px;--d:#7a35c9}
+  .ders-bar.ders-aktif{--d:#1659d6}.ders-bar.teneffus-aktif{--d:#15803d}.ders-bar.bekleme{--d:#b85f00}.ders-bar.bitti{--d:#5b6472}
+  html[data-theme="dark"] .ders-bar{--d:#b48bff}html[data-theme="dark"] .ders-bar.ders-aktif{--d:#7fa9ff}html[data-theme="dark"] .ders-bar.teneffus-aktif{--d:#5fd68a}html[data-theme="dark"] .ders-bar.bekleme{--d:#ffb35c}html[data-theme="dark"] .ders-bar.bitti{--d:#a9b2c0}
+  html[data-theme="dark"] #ekran_kumanda .ders-bar{box-shadow:none!important}
+  .ders-ic{grid-area:1/1;z-index:1;width:214px;height:214px;border-radius:50%;background:var(--cam);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5),0 20px 44px -20px rgba(30,16,80,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:18px}
+  html[data-theme="dark"] .ders-ic{box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),0 20px 44px -20px #000}
+  .can{width:46px;height:46px;color:var(--d);transform-origin:50% 10%}.teneffus-aktif .can{animation:can 2.4s ease-in-out infinite}
+  @keyframes can{0%,40%,100%{transform:none}8%,24%{transform:rotate(14deg)}16%,32%{transform:rotate(-14deg)}}
+  .ders-ic .ders-durum-metin{font-size:18px;line-height:1.2;text-align:center}.ders-ic .ders-durum-alt{text-align:center;font-size:13px;line-height:1.3}.ders-ic .ders-badge{background:var(--d);margin-top:4px;font-size:12px;padding:5px 12px}html[data-theme="dark"] .ders-ic .ders-badge{color:#0c0918}
+  .halka{grid-area:1/1;width:214px;height:214px;border-radius:50%;border:2px solid var(--d);opacity:.3;transform:scale(1.13)}.halka:nth-child(2){transform:scale(1.26);opacity:.18}.halka:nth-child(3){transform:scale(1.39);opacity:.09}
+  .teneffus-aktif .halka{animation:yay 2.4s ease-out infinite}.teneffus-aktif .halka:nth-child(2){animation-delay:.8s}.teneffus-aktif .halka:nth-child(3){animation-delay:1.6s}@keyframes yay{from{transform:scale(1);opacity:.55}to{transform:scale(1.42);opacity:0}}
+  .grid .btn .icon{color:#fff}.grid .btn .icon svg{width:26px;height:26px}
+  .ziller .btn{align-items:center!important;text-align:center!important;padding:18px 10px!important;font-size:17px!important}.ziller .btn .icon{width:64px;height:64px}.ziller .btn .icon svg{width:32px;height:32px}
+  .uyari{margin:4px 6px 12px;text-align:left;color:var(--yz2);font-size:15px}
+  #btn_mik{min-height:150px;flex-direction:column!important;font-size:18px}#btn_mik .icon{font-size:44px}
+  body:not([data-bolum=zil]) [data-b=zil],body:not([data-bolum=zil]):not([data-bolum=muzik]) [data-b="zil muzik"],body:not([data-bolum=anons]) [data-b=anons],body:not([data-bolum=muzik]) [data-b=muzik],body:not([data-bolum=toren]) [data-b=toren],body:not([data-bolum=ayar]) [data-b=ayar]{display:none!important}
+  .altSekme,.sustur{position:fixed;left:50%;transform:translateX(-50%);z-index:20;-webkit-backdrop-filter:blur(26px) saturate(1.8);backdrop-filter:blur(26px) saturate(1.8)}
+  .altSekme{bottom:calc(12px + env(safe-area-inset-bottom));width:min(480px,calc(100% - 24px));display:flex;padding:5px 74px 5px 5px;border-radius:32px;background:rgba(255,255,255,.78);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.9),0 14px 34px -12px rgba(30,16,80,.55)}
+  .altSekme button{flex:1;border:0;background:none;color:var(--yz2);border-radius:27px;padding:8px 2px 7px;font-size:12px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer}.altSekme svg{width:24px;height:24px}.altSekme button[aria-current=true]{background:#120f24;color:#fff}
+  html[data-theme="dark"] .altSekme{background:rgba(46,40,74,.82);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2)}html[data-theme="dark"] .altSekme button[aria-current=true]{background:#fff;color:#120f24}
+  .sustur{bottom:calc(17px + env(safe-area-inset-bottom));margin-left:calc(min(480px,100vw - 24px)/2 - 37px);z-index:21;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:64px;height:58px;border:0;border-radius:27px;background:#c42626;color:#fff;font-size:12px;font-weight:700;cursor:pointer}.sustur svg{width:26px;height:26px}.sustur:active{transform:translateX(-50%) scale(.94)}
+  #toast{bottom:calc(100px + env(safe-area-inset-bottom))}
+  @media (prefers-reduced-motion:reduce){.can,.halka{animation:none!important}}
   button{font-family:inherit}
 </style>
 <script>try{if(localStorage.getItem("kumanda-tema")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 </head>
 <body>
-<div id="surumEtiket" style="text-align:center;font-size:13px;font-weight:700;color:#2f3542;padding:6px 0 2px">oZil Kumanda <span style="font-weight:600;color:#888">v1.3.2</span><button type="button" id="paylasDugme" class="paylasBtn"></button><button type="button" id="temaDugme" aria-label="Koyu moda geç"></button></div>
+<div id="surumEtiket" style="text-align:center;font-size:13px;font-weight:700;color:#2f3542;padding:6px 0 2px">oZil Kumanda <span style="font-weight:600;color:#888">v1.4</span><button type="button" id="paylasDugme" class="paylasBtn"></button><button type="button" id="temaDugme" aria-label="Koyu moda geç"></button></div>
 <div id="ekran_giris">
   <h2 style="line-height:1.4">
     Nimetullah Nahçivani<br>
@@ -205,37 +231,34 @@
     <div id="durum_bar" class="durum-bekliyor" style="font-size:11px;padding:4px 10px;border-radius:20px;background:rgba(255,255,255,0.2);color:white;border:none">⏳ Bağlanıyor...</div>
   </div>
 
-  <div class="ders-bar" id="ders_durum_kart">
-    <div>
+  <div class="ders-bar" id="ders_durum_kart" data-b="zil">
+    <i class="halka"></i><i class="halka"></i><i class="halka"></i>
+    <div class="ders-ic">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="can"><path d="M6 9.5a6 6 0 1 1 12 0c0 5.5 2.3 7 2.3 7H3.7S6 15 6 9.5Z"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg>
       <div class="ders-durum-metin" id="ders_durum_metin">⏳ Program yükleniyor...</div>
       <div class="ders-durum-alt" id="ders_durum_alt"></div>
-    </div>
-    <div class="ders-badge badge-bekle" id="ders_durum_badge">...</div>
-  </div>
-
-  <div class="card">
-    <strong>🌤️ Hava Durumu</strong>
-    <div id="hava_bilgi" style="margin-top:10px;font-size:15px;color:#2c3e50">Yükleniyor...</div>
-  </div>
-
-  <div class="card">
-    <strong>🎤 Canlı Sesli Anons</strong>
-    <div style="margin-top:10px">
-      <div style="display:flex;gap:8px;align-items:stretch">
-        <input type="text" id="txt_anons" placeholder="Duyuru metnini yazın..." style="flex:1;padding:10px;border:1px solid #ced6e0;border-radius:5px;outline:none;font-size:15px" onkeydown="if(event.key==='Enter')anonsGonder()">
-        <select id="anons_tekrar" style="padding:10px;border:1px solid #ced6e0;border-radius:5px;font-size:14px;font-weight:bold;background:#fff;outline:none;width:70px">
-          <option value="1">1x</option>
-          <option value="2">2x</option>
-          <option value="3">3x</option>
-        </select>
-      </div>
-      <button class="btn blue" style="margin-top:8px;padding:10px 15px;flex-direction:row;box-shadow:none;width:100%" onclick="anonsGonder()">
-        <span style="font-size:18px">🔊</span>&nbsp;Oku
-      </button>
+      <div class="ders-badge badge-bekle" id="ders_durum_badge">...</div>
     </div>
   </div>
 
-  <div class="card">
+  <div class="grid ziller" data-b="zil">
+    <button class="btn dark" onclick="komutGonder('toplanma_zil','Toplanma Zili')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5a6 6 0 1 1 12 0c0 5.5 2.3 7 2.3 7H3.7S6 15 6 9.5Z"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg></span>Toplanma</button>
+    <button class="btn blue" onclick="komutGonder('ogr_zil','Öğrenci Zili')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5l9-4.5 9 4.5-9 4.5z"/><path d="M7 11.8V16c3 2 7 2 10 0v-4.2M21 9.5V15"/></svg></span>Öğrenci</button>
+    <button class="btn green" onclick="komutGonder('ogrt_zil','Öğretmen Zili')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M2.5 20c.4-4 2.6-6 5.5-6s5.1 2 5.5 6M13 4.5h8v8.5h-5"/></svg></span>Öğretmen</button>
+    <button class="btn orange" onclick="komutGonder('cikis_zil','Çıkış Zili')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4H6v16h8M11 12h10M17.5 8.5 21 12l-3.5 3.5"/></svg></span>Çıkış</button>
+  </div>
+
+  <div data-b="zil muzik" class="card">
+    <strong>🔊 Sistem Ses Seviyesi</strong>
+    <div class="slider-cont"><input type="range" id="ses_slider" min="0" max="100" value="80" oninput="sesGuncelle(this.value)"></div>
+    <div id="vol_val">%80</div>
+  </div>
+
+  <div class="grid" data-b="zil">
+    <button class="btn purple full" onclick="ekranGoster('zil')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="17.5" r="2.5"/><circle cx="17" cy="15.5" r="2.5"/><path d="M9.5 17.5V6l10-2v11.5"/></svg></span>Zil melodisi seç</button>
+  </div>
+
+  <div data-b="anons" class="card">
     <strong>🎙️ Mikrofon ile Canlı Anons (Web)</strong>
     <div style="margin-top:10px;">
       <button id="btn_mik" class="btn green full" onclick="mikToggle()" style="width:100%;">
@@ -258,36 +281,50 @@
     </div>
   </div>
 
-  <div class="card">
-    <strong>🔊 Sistem Ses Seviyesi</strong>
-    <div class="slider-cont"><input type="range" id="ses_slider" min="0" max="100" value="80" oninput="sesGuncelle(this.value)"></div>
-    <div id="vol_val">%80</div>
+  <div data-b="anons" class="card">
+    <strong>🎤 Canlı Sesli Anons</strong>
+    <div style="margin-top:10px">
+      <div style="display:flex;gap:8px;align-items:stretch">
+        <input type="text" id="txt_anons" placeholder="Duyuru metnini yazın..." style="flex:1;padding:10px;border:1px solid #ced6e0;border-radius:5px;outline:none;font-size:15px" onkeydown="if(event.key==='Enter')anonsGonder()">
+        <select id="anons_tekrar" style="padding:10px;border:1px solid #ced6e0;border-radius:5px;font-size:14px;font-weight:bold;background:#fff;outline:none;width:70px">
+          <option value="1">1x</option>
+          <option value="2">2x</option>
+          <option value="3">3x</option>
+        </select>
+      </div>
+      <button class="btn blue" style="margin-top:8px;padding:10px 15px;flex-direction:row;box-shadow:none;width:100%" onclick="anonsGonder()">
+        <span style="font-size:18px">🔊</span>&nbsp;Oku
+      </button>
+    </div>
   </div>
 
-  <div class="grid">
-    <button class="btn dark"   onclick="komutGonder('toplanma_zil','Toplanma Zili')"><span class="icon">🔔</span>Toplanma</button>
-    <button class="btn blue"   onclick="komutGonder('ogr_zil','Öğrenci Zili')"><span class="icon">🧑‍🎓</span>Öğrenci</button>
-    <button class="btn green"  onclick="komutGonder('ogrt_zil','Öğretmen Zili')"><span class="icon">👨‍🏫</span>Öğretmen</button>
-    <button class="btn orange" onclick="komutGonder('cikis_zil','Çıkış Zili')"><span class="icon">🚪</span>Çıkış</button>
+  <div class="grid" data-b="muzik">
+    <button class="btn purple full" onclick="ekranGoster('sarki')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h11M4 12h11M4 17h7"/><circle cx="17" cy="17" r="2.2"/><path d="M19.2 17V9l2 1"/></svg></span>Şarkı listesi</button>
+    <button class="btn purple full" onclick="komutGonder('muzik_toggle','Müzik Yayını')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8.5" width="18" height="11.5" rx="2.5"/><path d="M7 8.5 17 4"/><circle cx="8.5" cy="14.3" r="2.5"/><path d="M14.5 12.5h3.5M14.5 16h3.5"/></svg></span>Müzik (Aç/Kapat)</button>
   </div>
-  <div class="grid">
-    <button class="btn red" onclick="komutGonder('istiklal','İstiklal Marşı')"><span class="icon">🇹🇷</span>İstiklal Marşı</button>
-    <button class="btn red" onclick="komutGonder('siren','Siren Sesi')"><span class="icon">🚨</span>Siren Sesi</button>
-    <button class="btn red" onclick="komutGonder('saygi_1','1 Dk Saygı')"><span class="icon">⏱️</span>1 Dakika Saygı</button>
-    <button class="btn red" onclick="komutGonder('saygi_1_ist','1 Dk+İstiklal')"><span class="icon">⏱️</span>1 Dk+İst</button>
-    <button class="btn red full" onclick="komutGonder('saygi_2_ist','2 Dk+İstiklal')"><span class="icon">⏱️</span>2 Dakika Saygı + İstiklal</button>
+
+  <p class="uyari" data-b="toren">Bu düğmeler okulun tamamında duyulur.</p>
+  <div class="grid" data-b="toren">
+    <button class="btn red full" onclick="komutGonder('istiklal','İstiklal Marşı')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4.5c5-2.5 8 2.5 14 0v9c-6 2.5-9-2.5-14 0"/></svg></span>İstiklal Marşı</button>
+    <button class="btn red" onclick="komutGonder('saygi_1','1 Dk Saygı')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 1.5M10 3h4"/></svg></span>1 dk saygı</button>
+    <button class="btn red" onclick="komutGonder('saygi_1_ist','1 Dk+İstiklal')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 1.5M10 3h4"/></svg></span>1 dk + İstiklal</button>
+    <button class="btn red full" onclick="komutGonder('saygi_2_ist','2 Dk+İstiklal')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4l2.5 1.5M10 3h4"/></svg></span>2 dk saygı + İstiklal</button>
   </div>
-  <div class="grid">
-    <button class="btn purple full" onclick="ekranGoster('zil')"><span class="icon">🎼</span>ZİL MELODİSİ SEÇ</button>
-    <button class="btn purple full" onclick="ekranGoster('sarki')"><span class="icon">🎵</span>ŞARKI LİSTESİ</button>
-    <button class="btn purple full" onclick="komutGonder('muzik_toggle','Müzik Yayını')"><span class="icon">📻</span>Müzik (Aç/Kapat)</button>
-    <button class="btn gray full" onclick="komutGonder('sustur','Sustur')"><span class="icon">⏹️</span>SİSTEMİ SUSTUR</button>
+  <div class="grid" data-b="toren">
+    <button class="btn orange full" onclick="komutGonder('siren','Siren Sesi')"><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17v-4.5a5 5 0 0 1 10 0V17M5 20h14M5 17h14M12 3v1.5M4.5 6l1.2 1M19.5 6l-1.2 1"/></svg></span>Siren sesi</button>
+  </div>
+
+  <div class="grid" data-b="ayar">
     <button id="btn_sistem" class="btn full" onclick="sistemToggle()" style="background-color:#2ed573;box-shadow:0 4px #27ae60;grid-column:span 2">
       <span id="lbl_sistem">🟢 SİSTEM: AÇIK</span>
     </button>
   </div>
+  <div data-b="ayar" class="card">
+    <strong>🌤️ Hava Durumu</strong>
+    <div id="hava_bilgi" style="margin-top:10px;font-size:15px;color:#2c3e50">Yükleniyor...</div>
+  </div>
 
-  <div class="card" id="genel_ayar_card" style="display:none">
+  <div data-b="ayar" class="card" id="genel_ayar_card" style="display:none">
     <strong>⚙️ Genel Ayarlar</strong>
     <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
       <span>🔔 Teneffüs Müziği:</span><input type="checkbox" id="chk_teneffus" onchange="genelAyarGonder()">
@@ -298,13 +335,21 @@
     </div>
   </div>
 
-  <div class="footer">
+  <div class="footer" data-b="ayar">
     <a onclick="genelAyarGoster()">⚙️ Genel</a>
     <a onclick="ekranGoster('yonetim')">🔐 Yönetim</a>
     <a id="cihaz_yonetimi_btn" onclick="cihazYonetiminiAc()" style="display:none">🖥️ Cihazlar</a>
     <a onclick="qrGoster()">📱 QR</a>
     <a onclick="cikisYap()">🚪 Çıkış</a>
   </div>
+  <button class="sustur" onclick="komutGonder('sustur','Sustur')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2.5"/></svg>Sustur</button>
+  <nav class="altSekme" aria-label="Bölümler">
+    <button type="button" data-bol="zil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5a6 6 0 1 1 12 0c0 5.5 2.3 7 2.3 7H3.7S6 15 6 9.5Z"/><path d="M10 20a2.2 2.2 0 0 0 4 0"/></svg>Zil</button>
+    <button type="button" data-bol="anons"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/></svg>Anons</button>
+    <button type="button" data-bol="muzik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="17.5" r="2.5"/><circle cx="17" cy="15.5" r="2.5"/><path d="M9.5 17.5V6l10-2v11.5"/></svg>Müzik</button>
+    <button type="button" data-bol="toren"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4.5c5-2.5 8 2.5 14 0v9c-6 2.5-9-2.5-14 0"/></svg>Tören</button>
+    <button type="button" data-bol="ayar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>Ayar</button>
+  </nav>
 </div>
 
 <div id="ekran_cihaz_yonetimi" style="display:none;max-width:500px;margin:0 auto">
@@ -360,6 +405,15 @@
 </div>
 <div id="toast"></div>
 
+<script>
+// Alt sekmeler: Zil, Anons, Müzik, Tören, Ayar. Tören ve siren ayrı bölümde durur ki yanlışlıkla basılmasın.
+(function () {
+  var bs = document.querySelectorAll(".altSekme button");
+  function ac(b) { document.body.setAttribute("data-bolum", b); for (var i = 0; i < bs.length; i++) bs[i].setAttribute("aria-current", String(bs[i].getAttribute("data-bol") === b)); window.scrollTo(0, 0); }
+  for (var i = 0; i < bs.length; i++) bs[i].addEventListener("click", function () { ac(this.getAttribute("data-bol")); });
+  ac("zil");
+})();
+</script>
 <script>
 // Normal / koyu mod düğmesi. Seçim bu cihazda saklanır ("kumanda-tema"); varsayılan normal moddur.
 (function () {
